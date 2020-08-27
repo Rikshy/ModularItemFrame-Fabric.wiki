@@ -4,15 +4,21 @@ The fluid dispenser pulls out liquid of an attached tank and tries to place it i
 
 ***
 ### Details
-**Standard Interaction**:
+**Standard Interaction**
+   * None
 
-**Screwdriver Interaction**:
+**Screwdriver Interaction**
+   * None
 
-**Attached Interaction**:
+**Attached Interaction**
   * read above
 
+**Upgrade Effects**
+   * Range: attached inventory search range will extend by 1 per upgrade behind the frame
+   * Speed: reduces the delay between actions
+
 **Config**
+   * None
 
 **Recipe**
-
 [image]
