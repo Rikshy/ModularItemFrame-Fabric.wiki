@@ -4,11 +4,13 @@ Sucks items around itself (3x3 range) into the attached infentory.
 
 ***
 ### Details
-**Standard Interaction**:
+**Standard Interaction**
+   * None
 
-**Screwdriver Interaction**:
+**Screwdriver Interaction**
+   * None
 
-**Attached Interaction**:
+**Attached Interaction**
   * Needs to be attached to work
 
 **Upgrade Effects**
