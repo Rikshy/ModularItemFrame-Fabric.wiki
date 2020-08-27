@@ -22,5 +22,5 @@
     * [Auto Crafter](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Auto-Crafting-Module)
     * [Teleporter](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Teleporter-Module)
     * [Item Teleporter](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Item-Teleport-Module)
-    * [XP Vacuum](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/XP--Vacuum-Module)
+    * [XP](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/XP-Module)
     * [Fluid Dispenser](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Fluid-Dispenser)
