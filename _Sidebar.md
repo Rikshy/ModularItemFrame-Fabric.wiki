@@ -8,7 +8,7 @@
 **Modules**
   * Tier 1
     * [Item](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Item-Module)
-    * [I/O](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki-Fabric/I-O-Module)
+    * [I/O](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/I-O-Module)
     * [Tank](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Tank-Module)
     * Barrel
   * Tier 2
