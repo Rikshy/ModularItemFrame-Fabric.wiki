@@ -10,7 +10,7 @@
     * [Item](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Item-Module)
     * [I/O](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/I-O-Module)
     * [Tank](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Tank-Module)
-    * Barrel
+    * [Storage](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Storage-Module)
   * Tier 2
     * [Crafting](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Crafting-Module)
     * [Dispenser](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Dispenser-Module)
