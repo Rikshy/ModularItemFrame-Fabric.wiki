@@ -17,7 +17,6 @@
     * [XP](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/XP-Module)
     * [Vacuum](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Vacuum-Module)
     * [Trash can](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Trash-Can-Module)
-    * Tank Plus
   * Tier 3
     * [Auto Crafter](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Auto-Crafting-Module)
     * [Teleporter](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Teleporter-Module)
