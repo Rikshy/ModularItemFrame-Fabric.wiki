@@ -13,4 +13,8 @@ Items fed into the module, will be deleted, so be aware where you click. ;)
 **Attached Interaction**:
    * will turn any inventory into a trash can, deleting all items inside that inventory
 
+**Upgrade Effects**
+   * Range: attached inventory search range will extend by 1 per upgrade behind the frame
+   * Speed: reduces the delay between actions
+
 **Config**:
