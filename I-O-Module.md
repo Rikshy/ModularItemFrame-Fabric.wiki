@@ -12,7 +12,7 @@ This module is also required for other modules as a crafting component.
 **Screwdriver Interaction**
    * None
 
-**Attached Interaction**:
+**Attached Interaction**
    * [RC] puts 1 item of the held stack into the attached inventory
    * [SNEAK-RC] puts the held stack into the attached inventory, 2 fast clicks in the row will put all stacks of the same item instead.
    * [LC] gives you 1 item of the first found stack inside the inventory
