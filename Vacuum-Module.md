@@ -11,6 +11,10 @@ Sucks items around itself (3x3 range) into the attached infentory.
 **Attached Interaction**:
   * Needs to be attached to work
 
+**Upgrade Effects**
+   * Range: increses the scan zone by 1 per installed upgrade
+   * Speed: reduces the delay between actions
+
 **Config**
    * scanZoneRadius= base range for all range modules like vacuum [default=3]
 
