@@ -16,11 +16,12 @@ Linking frame you initiate the link from will be your vacuum module and the seco
    * None
 
 **Upgrade Effects**
-   * Range: attached inventory search range will extend by 1 per upgrade behind the frame
+   * Range: increases the vacuum range by 1 in every direction and also the item teleport range by 10 per upgrade
    * Speed: reduces the delay between actions
 
 **Config**
    * teleportRange= Base teleport distance [default=64]
+   * scanZoneRadius= base radius for vacuum [default=3]
 
 **Recipe**
 
