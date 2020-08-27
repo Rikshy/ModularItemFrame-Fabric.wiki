@@ -5,16 +5,22 @@ Linking frame you initiate the link from will be your vacuum module and the seco
 
 ***
 ### Details
-**Standard Interaction**:
+**Standard Interaction**
+   * None
 
-**Screwdriver Interaction**:
+**Screwdriver Interaction**
    * [SNEAK-RC] saves first location
    * [RC] establish a connection to the first location
 
-**Attached Interaction**:
+**Attached Interaction**
+   * None
+
+**Upgrade Effects**
+   * Range: attached inventory search range will extend by 1 per upgrade behind the frame
+   * Speed: reduces the delay between actions
 
 **Config**
-   * TeleportRange= Base teleport distance [default=64]
+   * teleportRange= Base teleport distance [default=64]
 
 **Recipe**
 
