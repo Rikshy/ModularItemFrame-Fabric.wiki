@@ -16,6 +16,10 @@ This module is also required for other modules as a crafting component.
    * [LC] gives you 1 item of the first found stack inside the inventory
    * [SNEAK-LC] gives you the first stack found inside the inventory
 
+**Upgrade Effects**
+   * Range: attached inventory search range will extend by 1 per upgrade behind the frame
+
+
 **Recipe**
 
 [image]
