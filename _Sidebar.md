@@ -13,10 +13,11 @@
     * [Storage](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Storage-Module)
   * Tier 2
     * [Crafting](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Crafting-Module)
+    * [BlockBreaker](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/BlockBreaker-Module)
+    * [BlockPlacer](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/BlockPlacer-Module)
     * [Dispenser](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Dispenser-Module)
-    * [XP](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/XP-Module)
     * [Vacuum](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Vacuum-Module)
-    * [Trash can](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Trash-Can-Module)
+    * [TrashCan](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Trash-Can-Module)
   * Tier 3
     * [Auto Crafter](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Auto-Crafting-Module)
     * [Teleporter](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Teleporter-Module)
