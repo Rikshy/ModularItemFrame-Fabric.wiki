@@ -6,9 +6,11 @@ This module is also required for other modules as a crafting component.
 
 ***
 ### Details
-**Standard Interaction**:
+**Standard Interaction**
+   * None
 
-**Screwdriver Interaction**:
+**Screwdriver Interaction**
+   * None
 
 **Attached Interaction**:
    * [RC] puts 1 item of the held stack into the attached inventory
@@ -19,6 +21,8 @@ This module is also required for other modules as a crafting component.
 **Upgrade Effects**
    * Range: attached inventory search range will extend by 1 per upgrade behind the frame
 
+**Config**
+   * None
 
 **Recipe**
 
