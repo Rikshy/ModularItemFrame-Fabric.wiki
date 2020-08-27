@@ -1,0 +1,26 @@
+### **Wiki**
+
+* [Home](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki)
+* [The Frame](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/The-Frame)
+  * Upgrades
+* [Screwdriver](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Screwdriver)
+
+**Modules**
+  * Tier 1
+    * [Item](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Item-Module)
+    * [I/O](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki-Fabric/I-O-Module)
+    * [Tank](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Tank-Module)
+    * Barrel
+  * Tier 2
+    * [Crafting](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Crafting-Module)
+    * [Dispenser](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Dispenser-Module)
+    * [XP](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/XP-Module)
+    * [Vacuum](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Vacuum-Module)
+    * [Trash can](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Trash-Can-Module)
+    * Tank Plus
+  * Tier 3
+    * [Auto Crafter](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Auto-Crafting-Module)
+    * [Teleporter](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Teleporter-Module)
+    * [Item Teleporter](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Item-Teleport-Module)
+    * [XP Vacuum](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/XP--Vacuum-Module)
+    * [Fluid Dispenser](https://github.com/Rikshy/ModularItemFrame-Fabric/wiki/Fluid-Dispenser)
