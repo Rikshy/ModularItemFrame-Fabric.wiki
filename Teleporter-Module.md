@@ -12,6 +12,10 @@ The teleporter module allows players to move quickly between two linked frames.
    * [RC] tries to establish a connection to the first location
 
 **Attached Interaction**:
+   * None
+
+**Upgrade Effects**
+   * Range: increases the teleport range by 10 per upgrade
 
 **Config**
    * TeleportRange= Base teleport distance [default=64]
