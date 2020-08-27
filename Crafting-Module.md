@@ -18,6 +18,9 @@ It's possible to configure the module using either one of the inventories or bot
        * Player - use only player inventory
        * Attached - use only attached inventory
 
+**Upgrade Effects**
+   * Range: attached inventory search range will extend by 1 per upgrade behind the frame
+
 **Recipe**
 
 [image]
