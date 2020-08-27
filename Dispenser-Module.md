@@ -4,11 +4,13 @@ I really would love to write more, but it only does one thing.
 
 ***
 ### Details
-**Standard Interaction**:
+**Standard Interaction**
+   * None
 
-**Screwdriver Interaction**:
+**Screwdriver Interaction**
+   * None
 
-**Attached Interaction**:
+**Attached Interaction**
   * periodically dispenses items outside of the attached inventory
 
 **Upgrade Effects**
