@@ -6,17 +6,20 @@ It's possible to configure the module using either one of the inventories or bot
 ***
 ### Details
 
-**Standard interaction**:
+**Standard interaction**
    * [RC] if no valid recipe is set a crafting grid GUI will open. Placing blocks inside the GUI will not consume them!
    * [RC] otherwise the frame will try to craft its outcome.
    * [SNEAK-RC] crafts as many items as material is present (max 1 stack)
 
-**Screwdriver interaction**:
+**Screwdriver interaction**
    * [RC] re-open the GUI to adjust the recipe
    * [SNEAK-RC] cycle through modes
        * Hybrid - use player and attached inventory
        * Player - use only player inventory
        * Attached - use only attached inventory
+
+**Attached Interaction**
+   * allows the module to use also the attached inventory
 
 **Upgrade Effects**
    * Range: attached inventory search range will extend by 1 per upgrade behind the frame
