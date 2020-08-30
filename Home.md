@@ -11,5 +11,6 @@ Special thanks to Siphalor for the awesome textures!
 
 * complete this wiki
 * make images
+* recipe balancing
 * some kind of collision module?
 
