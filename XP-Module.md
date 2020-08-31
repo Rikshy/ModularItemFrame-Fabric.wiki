@@ -25,4 +25,4 @@ Stores levels and xp, also sucks in XP around it
 
 **Recipe**
 
-[image]
+![](https://i.imgur.com/qrYoOIY.png)
