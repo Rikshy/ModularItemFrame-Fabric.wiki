@@ -19,4 +19,4 @@ Periodically breaks blocks in front of it.
 
 **Recipe**
 
-![](https://i.imgur.com/XSAPjxN.png)
+![](https://i.imgur.com/EFX2FkG.png)
