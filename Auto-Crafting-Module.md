@@ -17,4 +17,4 @@ It keeps the ability to use attached inventories and builds up on that by automa
 
 **Recipe**
 
-[image]
+![](https://i.imgur.com/xU7JZqU.png)
