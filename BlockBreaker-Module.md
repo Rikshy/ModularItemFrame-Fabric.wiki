@@ -11,7 +11,7 @@ Periodically breaks blocks in front of it.
    * None
 
 **Attached Interaction**
-  * periodically dispenses items outside of the attached inventory
+  * collects broken blocks into the attached inventory
 
 **Upgrade Effects**
    * Range: extends the range for breaking to (RangeUpgradeCount + 1)^2
