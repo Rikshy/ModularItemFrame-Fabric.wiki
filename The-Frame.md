@@ -7,6 +7,7 @@ Some modules grant access to inventories of attached blocks (e.g. chest).
 
 To make a frame usefull, you need to add a module to it.  
 The frame can further be modified with various upgrades.
+Modules which have periodical tasks can be disabled with a redstone signal.
 
 The base material for modules is the canvas:  
 ![](https://i.imgur.com/wFn3zt0.png)
