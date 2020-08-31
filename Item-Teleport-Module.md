@@ -25,4 +25,4 @@ Linking frame you initiate the link from will be your vacuum module and the seco
 
 **Recipe**
 
-[image]
+![](https://i.imgur.com/K9o9YH1.png)
