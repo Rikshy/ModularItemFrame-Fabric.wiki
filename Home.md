@@ -9,7 +9,7 @@ Special thanks to Siphalor for the awesome textures!
 
 ## todo list
 
-* complete this wiki
-* make images
-* some kind of collision module?
+* developer part of the wiki
+* make gifs
+* more modules? (collision based?)
 
