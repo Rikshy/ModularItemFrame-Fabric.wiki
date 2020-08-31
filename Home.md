@@ -5,7 +5,7 @@ Placed Frames can be fed with different modules. Current modules and their featu
 
 Special thanks to Siphalor for the awesome textures!
 
-![](https://imgur.com/a/IK5p13l)
+![](https://i.imgur.com/4rOR43Z.png)
 
 ## todo list
 
