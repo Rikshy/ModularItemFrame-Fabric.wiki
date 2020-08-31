@@ -24,4 +24,4 @@ Imho an odd feature. A tank inside a frame. It looks quite nice tho since the li
 
 **Recipe**
 
-[image]
+![](https://i.imgur.com/jrP12h5.png)
