@@ -21,4 +21,5 @@ Items fed into the module, will be deleted, so be aware where you click. ;)
    * None
 
 **Recipe**
-[image]
+
+![](https://i.imgur.com/BdqsMCP.png)
