@@ -22,4 +22,4 @@ Sucks items around itself (3x3 range) into the attached infentory.
 
 **Recipe**
 
-[image]
+![](https://i.imgur.com/DCfByaq.png)
