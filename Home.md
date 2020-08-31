@@ -5,12 +5,11 @@ Placed Frames can be fed with different modules. Current modules and their featu
 
 Special thanks to Siphalor for the awesome textures!
 
-[mod overview screenshot]
+![](https://imgur.com/a/IK5p13l)
 
 ## todo list
 
 * complete this wiki
 * make images
-* recipes/balancing
 * some kind of collision module?
 
