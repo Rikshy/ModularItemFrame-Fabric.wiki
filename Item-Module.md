@@ -3,11 +3,11 @@ The Item Module is almost identical to the vanilla Item Frame.
 Instead of simply inserting the item in your hand, the module will copy it and insert a "ghost item".
 The module will accept any item or block except module items or the screwdriver.
 
-![](https://i.imgur.com/yObf0HD.gif)
+![](https://i.imgur.com/FkAGN6o.gif)
 ***
 ### Details
 **Standard Interaction**
-   * [SNEAK-RC] Copy the item in your hand into the frame
+   * [RC] Copy the item in your hand into the frame
 
 **Screwdriver interaction**
    * [RC] Rotates the item in the frame clockwise. 
@@ -24,4 +24,4 @@ The module will accept any item or block except module items or the screwdriver.
 
 **Recipe**
 
-[SCREENSHOT]
+![](https://i.imgur.com/cEuvZX7.png)
