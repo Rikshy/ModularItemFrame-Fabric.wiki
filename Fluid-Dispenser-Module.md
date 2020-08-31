@@ -21,4 +21,5 @@ The fluid dispenser pulls out liquid of an attached tank and tries to place it i
    * None
 
 **Recipe**
-[image]
+
+![](https://i.imgur.com/nCSgDkT.png)
