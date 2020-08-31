@@ -26,4 +26,4 @@ It's possible to configure the module using either one of the inventories or bot
 
 **Recipe**
 
-[image]
+![](https://i.imgur.com/AASTCG8.png)
