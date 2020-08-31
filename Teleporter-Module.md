@@ -22,4 +22,4 @@ The teleporter module allows players to move quickly between two linked frames.
 
 **Recipe**
 
-[image]
+![](https://i.imgur.com/zpO0o54.png)
