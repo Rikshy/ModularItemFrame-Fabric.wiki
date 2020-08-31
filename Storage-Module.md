@@ -25,4 +25,4 @@ The storage module acts like a barrel or storage drawer, it accepts and holds on
 
 **Recipe**
 
-[image]
+![](https://i.imgur.com/vxZe8cr.png)
