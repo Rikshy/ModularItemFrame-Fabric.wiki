@@ -1,4 +1,4 @@
-There are currently 5 different Upgrades:
+There are currently 7 different Upgrades:
 
 * **BlastResist** ![](https://raw.githubusercontent.com/Rikshy/ModularItemFrame-Fabric/master/src/main/resources/assets/modularitemframe/textures/item/upgrade_resist.png): Protects the frame block and the attached block from anykind of explosions
 * **Speed** ![](https://raw.githubusercontent.com/Rikshy/ModularItemFrame-Fabric/master/src/main/resources/assets/modularitemframe/textures/item/upgrade_speed.png): Reduces the delay between ticking actions
